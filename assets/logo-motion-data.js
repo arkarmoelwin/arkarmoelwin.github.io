@@ -62,4 +62,9 @@ window.LOGO_MOTION_ITEMS = [
   {"file":"logo-062.mp4","title":"Win Store 2"},
   {"file":"logo-063.mp4","title":"Yosan"},
   {"file":"logo-064.mp4","title":"Ytnsy Logo Motion"},
+  {"file":"logo-075.mp4"},
+  {"file":"logo-076.mp4"},
+  {"file":"logo-077.mp4"},
+  {"file":"logo-078.mp4"},
+  {"file":"logo-079.mp4"},
 ];

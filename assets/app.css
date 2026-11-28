@@ -200,3 +200,12 @@
 
 .experience-history{display:grid;gap:24px;min-width:0}
 .job-card.job-card-text{grid-template-columns:minmax(0,1fr)}
+
+.vertical-showcase{padding:96px 0;border-bottom:1px solid var(--ink)}
+.vertical-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.vertical-grid article{min-width:0}
+.vertical-grid .cover{height:auto;aspect-ratio:var(--ratio,9/16)}
+.vertical-grid video{object-fit:contain}
+.vertical-grid .meta{align-items:center;gap:12px}
+.vertical-grid .meta p{margin:0;font:500 .8rem "DM Mono",monospace;color:var(--muted)}
+@media(max-width:620px){.vertical-showcase{padding:38px 0}.vertical-grid{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:82vw;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.vertical-grid article{scroll-snap-align:start}.vertical-grid .meta p{font-size:.75rem}}
