@@ -10,7 +10,7 @@ items.forEach((item, index) => {
   card.className = 'logo-card';
   card.hidden = index >= previewCount;
   const thumbnail = item.file.replace(/\.mp4$/i, '.jpg');
-  card.innerHTML = `<div class="logo-player" role="button" tabindex="0" aria-label="Play ${item.title}"><video muted loop playsinline preload="none" poster="assets/thumbnails/logo-motion/${thumbnail}" controlslist="nodownload noplaybackrate" disablepictureinpicture data-src="assets/videos/logo-motion/${item.file}"></video></div><h3>${item.title}</h3><small>LOGO MOTION / ${String(index + 1).padStart(2, '0')}</small>`;
+  card.innerHTML = `<div class="logo-player" role="button" tabindex="0" aria-label="Play logo motion video ${index + 1}"><video muted loop playsinline preload="none" poster="assets/thumbnails/logo-motion/${thumbnail}" controlslist="nodownload noplaybackrate" disablepictureinpicture data-src="assets/videos/logo-motion/${item.file}"></video></div><small>LOGO MOTION / ${String(index + 1).padStart(2, '0')}</small>`;
   gallery.appendChild(card);
 });
 

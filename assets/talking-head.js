@@ -8,7 +8,7 @@ items.forEach((item, index) => {
   const card = document.createElement('article');
   card.className = item.ratio === '16 / 9' ? 'talking-card is-landscape' : 'talking-card';
   const thumbnail = item.file.replace(/\.mp4$/i, '.jpg');
-  card.innerHTML = `<div class="talking-player" style="--ratio:${item.ratio}" role="button" tabindex="0" aria-label="Play ${item.title}"><video muted loop playsinline preload="none" poster="assets/thumbnails/talking-head/${thumbnail}" controlslist="nodownload noplaybackrate" disablepictureinpicture data-src="assets/videos/talking-head/${item.file}"></video></div><div class="card-meta"><div><h3>${item.title}</h3><small>VIDEO EDITING / ${String(index + 1).padStart(2, '0')}</small></div><span>↗</span></div>`;
+  card.innerHTML = `<div class="talking-player" style="--ratio:${item.ratio}" role="button" tabindex="0" aria-label="Play talking-head video ${index + 1}"><video muted loop playsinline preload="none" poster="assets/thumbnails/talking-head/${thumbnail}" controlslist="nodownload noplaybackrate" disablepictureinpicture data-src="assets/videos/talking-head/${item.file}"></video></div><div class="card-meta"><div><small>VIDEO EDITING / ${String(index + 1).padStart(2, '0')}</small></div><span>↗</span></div>`;
   gallery.appendChild(card);
 });
 
