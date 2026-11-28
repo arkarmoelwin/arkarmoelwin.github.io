@@ -15,6 +15,10 @@ window.MOTION_COLLECTION = {
       "ratio": "1080 / 1080"
     },
     {
+      "file": "post-004.mp4",
+      "ratio": "1920 / 1080"
+    },
+    {
       "file": "post-005.mp4",
       "ratio": "1800 / 1800"
     },
@@ -87,6 +91,10 @@ window.MOTION_COLLECTION = {
       "ratio": "1920 / 1080"
     },
     {
+      "file": "post-024.mp4",
+      "ratio": "1800 / 1800"
+    },
+    {
       "file": "post-025.mp4",
       "ratio": "1800 / 1800"
     },
@@ -127,6 +135,10 @@ window.MOTION_COLLECTION = {
       "ratio": "1800 / 1200"
     },
     {
+      "file": "post-035.mp4",
+      "ratio": "1920 / 1080"
+    },
+    {
       "file": "post-036.mp4",
       "ratio": "1920 / 1920"
     },
@@ -151,6 +163,10 @@ window.MOTION_COLLECTION = {
       "ratio": "1080 / 1080"
     },
     {
+      "file": "post-042.mp4",
+      "ratio": "1920 / 1080"
+    },
+    {
       "file": "post-043.mp4",
       "ratio": "1080 / 1080"
     },
@@ -161,6 +177,10 @@ window.MOTION_COLLECTION = {
     {
       "file": "post-045.mp4",
       "ratio": "1800 / 1800"
+    },
+    {
+      "file": "post-046.mp4",
+      "ratio": "1920 / 1080"
     },
     {
       "file": "post-047.mp4",
@@ -213,6 +233,10 @@ window.MOTION_COLLECTION = {
     {
       "file": "post-059.mp4",
       "ratio": "1920 / 1080"
+    },
+    {
+      "file": "post-060.mp4",
+      "ratio": "1080 / 1080"
     },
     {
       "file": "post-061.mp4",
@@ -355,11 +379,19 @@ window.MOTION_COLLECTION = {
       "ratio": "1920 / 1080"
     },
     {
+      "file": "post-096.mp4",
+      "ratio": "1920 / 1080"
+    },
+    {
       "file": "post-097.mp4",
       "ratio": "1920 / 1080"
     },
     {
       "file": "post-098.mp4",
+      "ratio": "1920 / 1080"
+    },
+    {
+      "file": "post-099.mp4",
       "ratio": "1920 / 1080"
     },
     {

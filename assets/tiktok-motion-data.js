@@ -43,8 +43,16 @@ window.MOTION_COLLECTION = {
       "ratio": "1080 / 1920"
     },
     {
+      "file": "tiktok-011.mp4",
+      "ratio": "1080 / 1920"
+    },
+    {
       "file": "tiktok-012.mp4",
       "ratio": "720 / 1280"
+    },
+    {
+      "file": "tiktok-013.mp4",
+      "ratio": "1080 / 1920"
     },
     {
       "file": "tiktok-014.mp4",
@@ -56,6 +64,10 @@ window.MOTION_COLLECTION = {
     },
     {
       "file": "tiktok-016.mp4",
+      "ratio": "1080 / 1920"
+    },
+    {
+      "file": "tiktok-017.mp4",
       "ratio": "1080 / 1920"
     },
     {
@@ -71,7 +83,15 @@ window.MOTION_COLLECTION = {
       "ratio": "1080 / 1920"
     },
     {
+      "file": "tiktok-021.mp4",
+      "ratio": "1080 / 1920"
+    },
+    {
       "file": "tiktok-022.mp4",
+      "ratio": "1080 / 1920"
+    },
+    {
+      "file": "tiktok-023.mp4",
       "ratio": "1080 / 1920"
     },
     {
@@ -97,6 +117,14 @@ window.MOTION_COLLECTION = {
     {
       "file": "tiktok-029.mp4",
       "ratio": "1080 / 1920"
+    },
+    {
+      "file": "tiktok-030.mp4",
+      "ratio": "1080 / 1920"
+    },
+    {
+      "file": "tiktok-031.mp4",
+      "ratio": "1080 / 1978"
     },
     {
       "file": "tiktok-032.mp4",
