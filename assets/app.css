@@ -134,6 +134,26 @@
   .job-copy span{margin-top:12px;font-size:.63rem;line-height:1.4}
 }
 
+/* Keep grid content inside its column at intermediate viewport widths. */
+.hero-copy,.hero>.portrait,.section-head>*,.about-grid>*,.credentials-grid>*{min-width:0}
+.hero h1{font-size:clamp(3.5rem,6.8vw,8rem)}
+.portrait{width:100%;max-width:430px;justify-self:end}
+.portrait>span{flex-wrap:wrap;gap:6px}
+.section-head{grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(24px,5vw,70px)}
+.job-card{grid-template-columns:minmax(100px,.7fr) minmax(0,1fr)}
+.job-copy h2{overflow-wrap:anywhere}
+@media(min-width:621px) and (max-width:1100px){
+  .hero{grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);gap:32px}
+  .hero h1{font-size:clamp(3rem,6.4vw,4.5rem)}
+  .portrait b,.portrait small{font-size:.7rem}
+  .credentials-grid{grid-template-columns:1fr}
+}
+@media(max-width:900px){.section-head{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){
+  .job-card{grid-template-columns:112px minmax(0,1fr)}
+  .swipe-hint{display:flex}
+}
+
 /* Final responsive spacing pass */
 @media(min-width:901px){
   .hero{min-height:calc(100vh - 88px);padding:56px 0}
