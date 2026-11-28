@@ -152,6 +152,7 @@
 @media(max-width:620px){
   .job-card{grid-template-columns:112px minmax(0,1fr)}
   .swipe-hint{display:flex}
+  .hero .mobile-title-portrait h1{font-size:clamp(1.8rem,8.6vw,3rem);line-height:.92;letter-spacing:-.065em}
 }
 
 /* Final responsive spacing pass */
