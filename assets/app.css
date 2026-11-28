@@ -197,3 +197,6 @@
   footer{padding:18px 0 26px}
   .category-button{padding:8px;font-size:.58rem;gap:5px}
 }
+
+.experience-history{display:grid;gap:24px;min-width:0}
+.job-card.job-card-text{grid-template-columns:minmax(0,1fr)}
