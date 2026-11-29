@@ -46,3 +46,40 @@ document.querySelectorAll('.cover-video').forEach((cover) => {
   });
   video.addEventListener('ended', () => cover.classList.remove('is-playing'));
 });
+
+
+// One-time entrances keep the work readable and leave content visible if JS fails.
+(() => {
+  const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (preference.matches || !('IntersectionObserver' in window) || !Element.prototype.animate) return;
+  const running = new Set();
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      observer.unobserve(entry.target);
+      if (preference.matches) return;
+      const animation = entry.target.animate([
+        { opacity: 0, transform: 'translateY(20px)' },
+        { opacity: 1, transform: 'translateY(0)' }
+      ], { duration: 650, delay: Number(entry.target.dataset.entranceDelay || 0), easing: 'cubic-bezier(.22,1,.36,1)' });
+      running.add(animation);
+      animation.finished.then(() => running.delete(animation), () => running.delete(animation));
+    });
+  }, { threshold: 0.08 });
+  const groups = [
+    '.hero-copy > *', '.specialties > article', '.work .section-head',
+    '.project-grid > .project', '.vertical-showcase .section-head',
+    '.vertical-grid > article', '.about-grid > *', '.job-card', '.toolkit',
+    '.contact > h2', '.contact-intro', '.enquiry-card'
+  ];
+  groups.forEach((selector) => document.querySelectorAll(selector).forEach((element, index) => {
+    element.dataset.entranceDelay = String(Math.min(index % 3, 2) * 75);
+    observer.observe(element);
+  }));
+  preference.addEventListener('change', () => {
+    if (!preference.matches) return;
+    observer.disconnect();
+    running.forEach((animation) => animation.cancel());
+    running.clear();
+  });
+})();
