@@ -221,3 +221,20 @@
 .working-note{max-width:680px;margin:24px auto 0;font-size:1rem;line-height:1.6;color:var(--muted)}
 .toolkit .languages{line-height:1.65}
 @media(max-width:620px){.contact-intro{font-size:1rem;margin-top:24px}.enquiry-grid{grid-template-columns:1fr;gap:16px;margin-top:28px}.enquiry-card{padding:24px}.enquiry-card .button{width:100%;justify-content:center}.working-note{text-align:left}}
+
+
+/* Small, deliberate movements; no looping distractions beside the videos. */
+@media (prefers-reduced-motion:no-preference) {
+  .button,.hire,.category-button{transition:transform .22s ease,background-color .22s ease,border-color .22s ease,color .22s ease}
+  .specialties article,.enquiry-card{transition:background-color .3s ease,border-color .3s ease}
+  .header nav a{position:relative}
+  .header nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+  .header nav a:focus-visible::after{transform:scaleX(1)}
+  @media (hover:hover) and (pointer:fine) {
+    .button:hover,.hire:hover,.category-button:hover{transform:translateY(-3px)}
+    .header nav a:hover::after{transform:scaleX(1)}
+    .enquiry-card:hover{border-color:var(--blue);background:rgba(36,73,219,.035)}
+  }
+  .button:active,.hire:active,.category-button:active{transform:translateY(0)}
+}
+@media (prefers-reduced-motion:reduce){.project:hover .cover,.portrait:hover,.contact-row a:hover .contact-icon,.talking-cover-art:hover img,.talking-mosaic:hover img{transform:none}}
